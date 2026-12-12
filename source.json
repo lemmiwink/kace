@@ -1,0 +1,12 @@
+{
+  "name": "Ytkace",
+  "identifier": "com.example.myrepo.ceccf864",
+  "apps": [
+    {
+      "name": "YouTube ",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "version": "1.2.1",
+      "downloadURL": "https://localhost.flarestore.app:8080/download/YouTube_21.49.5_signed_(2)/YouTube_21.49.5_signed.ipa"
+    }
+  ]
+}
